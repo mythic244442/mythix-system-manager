@@ -78,3 +78,7 @@ mythix-system-manager/
   tests/
     test_core_and_repos.py   unit tests for core helpers & repo parsers
 ```
+
+## License
+
+GPL-2.0 — see [LICENSE](LICENSE).
